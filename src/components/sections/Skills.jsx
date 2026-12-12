@@ -11,6 +11,51 @@ export const Skills = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 
+
+            {/* Networking */}
+            <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-yellow-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
+              <h3 className="text-xl font-bold mb-2">Networking</h3>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  "OSI & TCP/IP Models",
+                  "IPv4 Addressing",
+                  "Subnetting",
+                  "DNS & DHCP",
+                  "Ethernet & Switching",
+                  "Packet Tracer",
+                  "Cisco IOS Basics",
+                ].map((skill, key) => (
+                  <span
+                    key={key}
+                    className="bg-yellow-500/10 text-red-500 py-1 px-3 rounded-full text-sm hover:bg-yellow-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            {/* Cybersecurity */}
+            <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-yellow-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
+              <h3 className="text-xl font-bold mb-2">Cybersecurity</h3>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  "Threat & Attack Types",
+                  "Network Defense Fundamentals",
+                  "Endpoint Security",
+                  "CCST Cybersecurity (in progress)",
+                ].map((skill, key) => (
+                  <span
+                    key={key}
+                    className="bg-yellow-500/10 text-red-500 py-1 px-3 rounded-full text-sm hover:bg-yellow-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+
             {/* Data & Analytics */}
             <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-yellow-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
               <h3 className="text-xl font-bold mb-2">Data</h3>
