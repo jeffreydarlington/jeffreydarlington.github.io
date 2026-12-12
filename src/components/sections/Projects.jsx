@@ -7,12 +7,12 @@ export const Projects = () =>{
         
 
         <div className="max-w-5xl mx-auto px-4">
-            <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-red-500 to-yellow-400 bg-clip-text text-transparent text-center"> 
+            <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-purple-500 to-green-400 bg-clip-text text-transparent text-center"> 
                 Featured Projects
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-        <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-yellow-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
+        <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-green-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
                 <h3 className="text-xl font-bold mb-2">Cisco Labs - CCST</h3>
                 <p className="text-gray-400 mb-4">
                  A collection of hands-on Cisco networking labs covering foundational networking concepts and practical configuration exercises for CCST preparation.
@@ -21,7 +21,7 @@ export const Projects = () =>{
                          {["Cisco", "Networking", "CCST"].map((tech, key) => (
                              <span
                                  key={key}
-                                    className="bg-yellow-500/10 text-red-500 py-1 px-3 rounded-full text-sm hover:bg-yellow-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all"
+                                    className="bg-green-500/10 text-purple-500 py-1 px-3 rounded-full text-sm hover:bg-green-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all"
                              >
                             {tech}
                         </span>
@@ -31,14 +31,14 @@ export const Projects = () =>{
                         <div className="flex justify-between items-center">
                              <a
                              href="https://github.com/jeffreydarlington/Cisco-Labs-CCST"
-                            className="text-red-400 hover:text-yellow-300 transition-colors my-4"
+                            className="text-purple-400 hover:text-green-300 transition-colors my-4"
                            >
                             View Project →
                             </a>
                             </div>
                         </div>
 
-            <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-yellow-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
+            <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-green-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
 
                     <h3 className="text-xl font-bold mb-2">Revenue-Data-and-Building-a-Dashboard-v1</h3>
                     <p className="text-gray-400 mb-4">
@@ -48,7 +48,7 @@ export const Projects = () =>{
                         {["Python","Jupyter Notebook","WebScraping", "BeautifulSoup"].map((tech, key)=>(
                             <span 
                             key={key}
-                                className="bg-yellow-500/10 text-red-500 py-1 px-3 rounded-full text-sm hover:bg-yellow-500/20
+                                className="bg-green-500/10 text-purple-500 py-1 px-3 rounded-full text-sm hover:bg-green-500/20
                                                 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all
                             "
                             >
@@ -59,7 +59,7 @@ export const Projects = () =>{
 
                     <div className="flex justify-between items-center">
                         <a href="https://github.com/jeffreydarlington/Revenue-Data-and-Building-a-Dashboard-v1/tree/main" 
-                        className="text-red-400 hover:text-yellow-300 transition-colors my-4"
+                        className="text-purple-400 hover:text-yellow-300 transition-colors my-4"
                         >View Project → {""}</a>
                      </div>
                     </div>
@@ -72,7 +72,7 @@ export const Projects = () =>{
                         {["C++"].map((tech, key)=>(
                             <span 
                             key={key}
-                                className="bg-yellow-500/10 text-red-500 py-1 px-3 rounded-full text-sm hover:bg-yellow-500/20
+                                className="bg-yellow-500/10 text-purple-500 py-1 px-3 rounded-full text-sm hover:bg-yellow-500/20
                                                 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all
                             "
                             >
@@ -83,7 +83,7 @@ export const Projects = () =>{
 
                     <div className="flex justify-between items-center">
                         <a href="https://github.com/jeffreydarlington/CPU_Simulator" 
-                        className="text-red-400 hover:text-yellow-300 transition-colors my-4"
+                        className="text-purple-400 hover:text-yellow-300 transition-colors my-4"
                         >View Project → {""}</a>
                     </div>
                 </div>
