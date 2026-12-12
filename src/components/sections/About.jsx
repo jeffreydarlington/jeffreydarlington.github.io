@@ -32,7 +32,11 @@ export const About = () => {
 
             <div className="rounded-xl p-8 border-white/10 border hover:-translate-y-1 transition-all">
                 <p className="text-gray-300 mb-6">
-                Software & Data Developer focused on building strong skills across backend development, data analysis, and problem-solving. I'm currently working with Java, Python, SQL, Docker, and Linux to build practical projects, alongside Excel and Power BI for clear data insights and simple data solutions.
+                Software Developer with a data focus, building strong skills across backend development, frontend development, data analysis, and problem-solving. I work with Java, Python, SQL, 
+                and C/C++, and I build practical projects using React, Docker, Git, and Linux. On the data side, I use Python (Pandas, Matplotlib),
+                SQL databases like PostgreSQL and MySQL, and Excel to turn raw data into clear insights. I'm also building a foundation in cybersecurity,
+                including networking (TCP/IP, DNS, subnetting), Linux security, authentication and encryption basics, and log and packet analysis, with a focus on 
+                understanding how systems work under the hood.                
                 </p>
                 <div className="grid grid-cols-1 md:grid-cools-2 gap-6">
                     <div className="rounded-xl p-6 hover:-translate-y-1 transition-all">

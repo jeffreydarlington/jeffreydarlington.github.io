@@ -11,7 +11,8 @@ export const Home = () =>{
                 </h1>
 
                 <p className="text-gray-400 text-lg mb-8 max-w-lg mx-auto">
-                Software Developer with also data focused on building strong skills across backend development, data analysis, and problem-solving. I'm currently working with Java, Python, SQL, Docker, and Linux to build practical projects, alongside Excel for clear data insights and simple data solutions.
+                Software Developer with a data focus, building practical projects with Java, Python, SQL, React, Docker, and Linux. 
+                I turn raw data into clear insights with Excel and Pandas, and I'm building cybersecurity fundamentals in networking and Linux security.                
                 </p>
                 <div className="flex justify-center space-x-4">
                     <a href="#projects" 
