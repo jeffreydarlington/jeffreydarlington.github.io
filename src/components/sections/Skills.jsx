@@ -5,7 +5,7 @@ export const Skills = () => {
     <section id="Skills" className="min-h-screen flex items-center justify-center py-20">
       <RevealOnScroll>
         <div className="max-w-5xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-purple-500 to-yellow-300  bg-clip-text text-transparent text-center">
+          <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-purple-500 to-green-300  bg-clip-text text-transparent text-center">
             Skills
           </h2>
 
