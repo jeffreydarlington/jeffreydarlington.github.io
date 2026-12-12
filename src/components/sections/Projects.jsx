@@ -38,31 +38,6 @@ export const Projects = () =>{
                 </div>
                 
                 <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-yellow-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
-                    <h3 className="text-xl font-bold mb-2">Weather App</h3>
-                    <p className="text-gray-400 mb-4">
-                    A simple weather application that fetches and displays current weather data for a specified location using HTML, CSS, and JavaScript. The app utilizes a weather API to retrieve real-time weather information and presents it in a user-friendly interface.
-                    </p>
-                    <div className="flex flex-wrap gap-2 mb-4">
-                        {["HTML","JavaScript","CSS"].map((tech, key)=>(
-                            <span 
-                            key={key}
-                                className="bg-yellow-500/10 text-red-500 py-1 px-3 rounded-full text-sm hover:bg-yellow-500/20
-                                                hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all
-                            "
-                            >
-                                {tech}
-                            </span>
-                        ))}
-                    </div>
-
-                    <div className="flex justify-between items-center">
-                        <a href="https://github.com/jeffreydarlington/WeatherApp" 
-                        className="text-red-400 hover:text-yellow-300 transition-colors my-4"
-                        >View Project → {""}</a>
-                    </div>
-                </div>
-
-                <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-yellow-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
                     <h3 className="text-xl font-bold mb-2">Landing Page</h3>
                     <p className="text-gray-400 mb-4">
                     A responsive landing page built using HTML, CSS, and JavaScript. The design features a modern layout with engaging visuals and interactive elements to attract and retain visitors.
@@ -90,54 +65,6 @@ export const Projects = () =>{
                         <a href="https://jeffreydarlington.github.io/Landing_Pages/" 
                         className="text-red-400 hover:text-yellow-300 transition-colors my-4"
                         >View Live →{""}</a>
-                    </div>
-                </div>
-
-                <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-yellow-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
-                    <h3 className="text-xl font-bold mb-2">Digital Clock</h3>
-                    <p className="text-gray-400 mb-4">
-                    This project is a simple digital clock that displays the current time with hours, minutes, and seconds. The clock is designed with a modern UI, using HTML, CSS, and JavaScript. It updates every second to reflect the real-time clock.                    </p>
-                    <div>
-                        {["HTML","JavaScript","CSS"].map((tech, key)=>(
-                            <span 
-                            key={key}
-                                className="bg-yellow-500/10 text-red-500 py-1 px-3 rounded-full text-sm hover:bg-yellow-500/20
-                                                hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all
-                            "
-                            >
-                                {tech}
-                            </span>
-                        ))}
-                    </div>
-
-                    <div className="flex justify-between items-center">
-                        <a href="https://github.com/jeffreydarlington/DigitalClock" 
-                        className="text-red-400 hover:text-yellow-300 transition-colors my-4"
-                        >View Project → {""}</a>
-                    </div>
-                </div>
-
-                <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-yellow-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
-                    <h3 className="text-xl font-bold mb-2">To-Do List App</h3>
-                    <p className="text-gray-400 mb-4">
-                    A simple to-do list application built using HTML, CSS, and JavaScript.</p>
-                    <div>
-                        {["HTML","JavaScript","CSS"].map((tech, key)=>(
-                            <span 
-                            key={key}
-                                className="bg-yellow-500/10 text-red-500 py-1 px-3 rounded-full text-sm hover:bg-yellow-500/20
-                                                hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all
-                            "
-                            >
-                                {tech}
-                            </span>
-                        ))}
-                    </div>
-
-                    <div className="flex justify-between items-center">
-                        <a href="https://github.com/jeffreydarlington/To-Do-List-App" 
-                        className="text-red-400 hover:text-yellow-300 transition-colors my-4"
-                        >View Project → {""}</a>
                     </div>
                 </div>
                 
