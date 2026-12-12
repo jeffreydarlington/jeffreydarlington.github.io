@@ -11,7 +11,7 @@ export const Navbar = ({menuOpen, setMenuOpen}) =>{
             <div className="flex justify-between items-center h-16 ">
                 <a href="#home" className="font-mono text-xl font-bold text-white">
                     {" "}
-                    <span className="font-semibold">jeffrey-darlington</span>
+                    <span className="font-semibold">tm-jeffrey-darlington</span>
                     <span className="bg-gradient-to-r from-purple-500 to-green-300 bg-clip-text text-transparent">.tech</span>
                 </a>
 
