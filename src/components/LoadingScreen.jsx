@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 
 export const LoadingScreen = ({ onComplete }) =>{
     const [text, setText] = useState("");
-    const fullText = "Hello There! I'm Tamaramieka Jeffrey Darlington";
+    const fullText = "Welcome to my portfolio website!";
 
     useEffect(() =>{
         let index = 0;
